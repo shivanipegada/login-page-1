@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+ </head>
+ <body>
+      <form onsubmit="handleSubmit(); return false;">
+
+        <div class="container">
+
+        <div class="sub-container">
+
+         <div class="mail-section">
+         <input type="text" placeholder="Email or Mobile No." id="email"  name="email" autocomplete="email">
+          <span class="icons"><i class="fa-solid fa-envelope" ></i> </span> 
+         </div>
+          
+         <div class="password-section">
+           <input type="password" placeholder="password" id="password"  name="password"  autocomplete="current-password">
+            <span class="icons"><i class="fa-solid fa-lock" class="icons"></i></span>
+         </div>
+
+         <div class="signin-section">
+             <input type="checkbox" id="rememberMe" name="rememberMe" style="font-size: 60px;"  > Remember Me
+             <button type="submit" class="signin-btn">Sign in</button>
+         </div>
+
+         <div>-OR-</div>
+
+         <div class="forget-button">
+            <button type="button" class="forget-btn">Forget password</button>
+         </div>
+
+         <div class="admin">
+            <p class="admin-tag">Admin Login</p>
+         </div>
+       
+        </div>
+
+        </div>
+
+         <div class="container-2">
+           <div id="userList"></div>
+         </div>
+    </form>
+
+    <script src="./script.js"></script>
+ </body>
+ </html>
